@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>مشروعي الجديد</title>
+    <style>
+        body { text-align: center; margin-top: 50px; font-family: sans-serif; }
+        #message { font-size: 30px; margin-top: 20px; font-weight: bold; color: #00d4ff; }
+        button { padding: 15px 30px; font-size: 18px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <button onclick="playAndShow()">اضغط هنا</button>
+    
+    <div id="message"></div>
+
+    <audio id="mySound">
+        <source src="Recording.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function playAndShow() {
+            // 1. تشغيل ملف الصوت الخاص بك
+            const sound = document.getElementById('mySound');
+            sound.currentTime = 0; // يبدأ الصوت من البداية عند كل نقرة
+            sound.play();
+
+            // 2. إظهار النص
+            const msgDiv = document.getElementById('message');
+            msgDiv.textContent = "نيكمك نيكمك يالقحبة يا لعفريت نتاع زبي واحد مراه شيكوري"; 
+        }
+    </script>
+
+</body>
+</html>
